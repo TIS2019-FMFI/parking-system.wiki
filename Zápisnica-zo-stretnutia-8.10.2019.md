@@ -1,4 +1,4 @@
-# Prítomní: Tatiana Gyurcsovicsova, Marek Jaroš, Zuzana Hlávková
+ ### Prítomní: Tatiana Gyurcsovicsova, Marek Jaroš, Zuzana Hlávková
 
 Agenda bola nasledovná:
 
