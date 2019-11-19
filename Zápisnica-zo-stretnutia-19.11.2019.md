@@ -6,17 +6,11 @@
 3. Rozdelenie práce do nasledujúceho stretnutia skupiny
   
 ### 1. Zhodnotenie vykonanej práce od minulého stretnutia skupiny:
-Všetci sme pracovali na zapracovaní požiadaviek do katalógu požiadaviek. Zjednotili sme požiadavky na filtre štatistík a naše návrhy na tieto filtre sme poslali p. Vargovi.
-Zuzka editovala KP a zároveň vytvorila prvý návrh UML class diagramu
-Marek kontaktoval p. Vargu a vytvoril prvý návrh UML component diagramu
-Tatiana vypracovala návrhy GUI pre nové obrazovky a vytvorila prvý návrh UML state diagramu 
+Ani hovno. 
 
 ### 2. Prediskutovanie poznatkov zo stretnutia s p. Petrovičom
 
-Na stretnutí nám p. Petrovič povedal niekoľko pripomienok ku KP. Tieto pripomienky sme zobrali na vedomie a na stretnutí sme ich všetci prediskutovali a KP sme upravili. Z analýzi pripomienok vyplynulo niekoľko nasledujúcich problémov:
-- parkovacie miesto pre invalida musí byť vhodne označené
-- je výhodnejšie držať zoznam notifikácií
-- potreba prepracovať GUI
+Prediskutovali sme pripomienky p. Petroviča a spoločnými silami sme ich zapracovali do **Katalógu požiadaviek**. Vytvorili sme finálnu verziu a v issue [#2](https://github.com/TIS2019-FMFI/parking-system/issues/2) sme označili p. Petroviča. Čakáme na jeho schválenie. Akonáhle sa tak stane, verziu posielame na schválenie p. Vargovi.
 
 ### 3. Rozdelenie práce do nasledujúceho stretnutia skupiny
 
